@@ -1,4 +1,3 @@
-# AIML__PRACTICAL__DIPAK-KUMAR_RU_25-10472
 AIML PRACTICAL
 
 📚 Artificial Intelligence and Machine Learning Practicals
